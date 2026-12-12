@@ -1,5 +1,4 @@
 
-<h1 align="center">Hi, I'm Maxim Obraztsov 👋</h1>
 
 <h3 align="center">AI Engineering Student | Software Developer</h3>
 
