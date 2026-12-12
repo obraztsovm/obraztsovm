@@ -20,7 +20,7 @@
 ### ⚙️ Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postgres,fastapi,pycharm,idea,сlion" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postgres,fastapi,pycharm,idea" />
 </p>
 
 ### 📊 GitHub Statistics
